@@ -1,0 +1,6 @@
+
+1/29/17 Met with group about goals and roles. Discussed the best way of communication and how we will be meeting and moving forward.
+
+2/3/17-2/4/17 Received new laptop and installed all necessary software on it to do project. Software including Unity, Visual Studio, Android Studio, and Slack. Also started some research on a way I can develop an app for an iPhone on a windows machine. I downloaded Intel XDK to program for iOS devices using HTML5.
+
+2/5/17 Met with group and decided that Weston will do some catching up with Unity and we will all try to do the demo. We decided that Alan will find one of his friends to do the interview but if we find someone, we can ask them to do an interview. I also performed the tutorial and researched how node.js is being used in this project. I even researched and downloaded a demo from Intel XDK to see if the software will be useful for this project.
