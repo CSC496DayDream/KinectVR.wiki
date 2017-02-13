@@ -7,7 +7,6 @@ Student, QU
 duncaal@quincy.edu
 
 
-Jasmine Luckett
-Student, QU
-luckeja@quincy.edu
-Jasmine has expressed that she really wants to start getting in shape for the new year but doesn't have time to leave her room. This app would save time for her and benefit her physical wellness.
+Kurtwood Greene
+Student,QU
+greenku@quincy.edu
