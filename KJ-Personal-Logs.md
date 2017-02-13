@@ -7,5 +7,5 @@
 
 2/12/17
 Met with group and interviewed our client Calvin Shoop. 
-We also decided on what exactly what we will be using the Kinect VR and Google Cardboard/ mobile app. We decided to make a workout app that will assist in perfecting the user's form and technique. 
+We will be using the Kinect VR and Google Cardboard/ mobile app to fulfill the project requirements. We decided to make a workout app that will assist in perfecting the user's form and technique. 
 Decided that we will meet twice on Tuesday: During the day and at night.
