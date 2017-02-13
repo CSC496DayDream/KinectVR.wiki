@@ -13,3 +13,5 @@
 2/5/2017 - Group meet to see where we are on research and to see what else needs to be looked at. We set a deadline to have kinect vr demo done by the 2/12/2017. Weston will work on Unity research while KJ and I mainly focus on getting the Demo to work.
 
 2/6/2017 - Got a Hello world with node.js to work, still need to use it more and test things so demo will be easy to set up. Also did android studio hello world, not sure how much we will need to use it and what functionalities of it we will use.
+
+Week of the 6th: Found a client and discussed what they want to see out of kinect vr. Went over options came to a decision for a fitness app for kinectvr. Calvin agreed to be very involved in this process. 
