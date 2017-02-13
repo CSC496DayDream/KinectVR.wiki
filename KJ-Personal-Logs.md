@@ -6,4 +6,6 @@
 2/5/17 Met with group and decided that Weston will do some catching up with Unity and we will all try to do the demo. We decided that Alan will find one of his friends to do the interview but if we find someone, we can ask them to do an interview. I also performed the tutorial and researched how node.js is being used in this project. I even researched and downloaded a demo from Intel XDK to see if the software will be useful for this project.
 
 2/12/17
-Met with group and reviewed the interview that was had with our client
+Met with group and interviewed our client Calvin Shoop. 
+We also decided on what exactly what we will be using the Kinect VR and Google Cardboard/ mobile app. We decided to make a workout app that will assist in perfecting the user's form and technique. 
+Decided that we will meet twice on Tuesday: During the day and at night.
