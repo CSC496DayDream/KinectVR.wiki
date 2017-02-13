@@ -1,1 +1,2 @@
 Description of Project
+describes what your project will be. Focus on the goals of the project: what the app will achieve (not so much on what it will look like). This is meant to be your general vision statement. Also specify the platform you are targeting.
