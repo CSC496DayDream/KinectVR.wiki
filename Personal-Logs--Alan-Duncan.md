@@ -15,3 +15,6 @@
 2/6/2017 - Got a Hello world with node.js to work, still need to use it more and test things so demo will be easy to set up. Also did android studio hello world, not sure how much we will need to use it and what functionalities of it we will use.
 
 Week of the 6th: Found a client and discussed what they want to see out of kinect vr. Went over options came to a decision for a fitness app for kinectvr. Calvin agreed to be very involved in this process. 
+
+12/13-12/19
+Met with client to discuss design options and see what he would want to see. We provided our input to try and plan out th design based off of functionality of kinect and vr. Client wants a mirror to be put into the game. He wants this as another way to help him get what he wants out of the app. There is a mirror in a test scene for Unity so this is possible. 
