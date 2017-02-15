@@ -9,3 +9,6 @@
 Met with group and interviewed our client Calvin Shoop. 
 We will be using the Microsoft Kinect and Google Cardboard/ mobile app as the Virtual Reality to fulfill the project requirements. We decided to make a workout app that will assist in perfecting the user's form and technique. 
 Decided that we will meet twice on Tuesday: During the day and at night, to work more on the design for this app.
+
+2/14/17
+Met with Alan twice and got our rough and detailed designs done. We drew the rough design and made an alternative for the main menu. We also used Mockflow to do our wireframes for the mobile virtual reality app. We also met with Calvin to see if he liked what we did. 
