@@ -16,5 +16,10 @@
 
 Week of the 6th: Found a client and discussed what they want to see out of kinect vr. Went over options came to a decision for a fitness app for kinectvr. Calvin agreed to be very involved in this process. 
 
-12/13-12/19
-Met with client to discuss design options and see what he would want to see. We provided our input to try and plan out th design based off of functionality of kinect and vr. Client wants a mirror to be put into the game. He wants this as another way to help him get what he wants out of the app. There is a mirror in a test scene for Unity so this is possible. 
+2/13-2/19
+Met with client to discuss design options and see what he would want to see. We provided our input to try and plan out th design based off of functionality of kinect and vr. Client wants a mirror to be put into the game. He wants this as another way to help him get what he wants out of the app. There is a mirror in a test scene for Unity so this is possible.
+
+2/20-2/26
+Working on creating a carboard demo environment. Will try to get kinect to also work with it. 
+
+Successfully made a small cardboard demo, could use it to test as the project progresses. The next big step is to get the kinect working with this demo so we can use it as the controller. After this step things will begin to flow progression wise. 
