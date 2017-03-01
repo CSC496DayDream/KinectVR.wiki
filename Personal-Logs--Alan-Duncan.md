@@ -23,3 +23,9 @@ Met with client to discuss design options and see what he would want to see. We 
 Working on creating a carboard demo environment. Will try to get kinect to also work with it. 
 
 Successfully made a small cardboard demo, could use it to test as the project progresses. The next big step is to get the kinect working with this demo so we can use it as the controller. After this step things will begin to flow progression wise. 
+
+2/26-3/5
+Trying to figure out cardboard app connectivity to the Node js server. 
+So far the kinect correctly detects motion and interacts with the client scene through node js. Had to edit some code so I could connect correctly, nothing major. 
+KJ and want to be able to get the cardboard to connect correctly. I am hoping to find a small workaround to this. 
+Next report we hope to have a better demo with cardboard and connect that accurately tracks and replicates motion with the characters. 
