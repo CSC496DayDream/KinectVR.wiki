@@ -27,5 +27,6 @@ Successfully made a small cardboard demo, could use it to test as the project pr
 2/26-3/5
 Trying to figure out cardboard app connectivity to the Node js server. 
 So far the kinect correctly detects motion and interacts with the client scene through node js. Had to edit some code so I could connect correctly, nothing major. 
-KJ and want to be able to get the cardboard to connect correctly. I am hoping to find a small workaround to this. 
+KJ and I want to be able to get the cardboard to connect correctly. I am hoping to find a small workaround to this. 
 Next report we hope to have a better demo with cardboard and connect that accurately tracks and replicates motion with the characters. 
+Having problems converting building the scenes onto my phone now, so testing cannot really be done till this is fixed. Need to see if I changed anything to where it will not work now, do not think I did anything major. For now I can mess around with the kinect and make a smaller test environment with that, one that can replicate what we want to create in the end. 
