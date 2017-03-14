@@ -30,3 +30,20 @@ So far the kinect correctly detects motion and interacts with the client scene t
 KJ and I want to be able to get the cardboard to connect correctly. I am hoping to find a small workaround to this. 
 Next report we hope to have a better demo with cardboard and connect that accurately tracks and replicates motion with the characters. 
 Having problems converting building the scenes onto my phone now, so testing cannot really be done till this is fixed. Need to see if I changed anything to where it will not work now, do not think I did anything major. For now I can mess around with the kinect and make a smaller test environment with that, one that can replicate what we want to create in the end. 
+
+3/6-3/14
+Created a small prototype environment. 
+
+
+This environment will be small has just enough room. May need to fix scaling however, the character models seems to move only short distances. 
+
+
+The team ran into a small problem where the cardboard camera is not correlating with the kinect data and the character it mimics. More time will be spent later trying to fix this. 
+
+
+Core functionalities will be more of a focus so smaller problems do not take up more time than they need to. 
+
+
+Collisions and triggers with boxes works perfectly. Will evolve this to work with how each exercise should be done. 
+
+
