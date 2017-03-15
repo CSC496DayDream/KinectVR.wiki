@@ -22,9 +22,15 @@ Personally worked on getting the tutorial to work on an my iPhone through instal
 3/10/17 - 3/13/17
 Researched and experimented ways to combine the kinect prefab and the GoogleVR prefab in one project all week. 
 The VR interface is working and the kinect is detecting when people are in the playing area. 
-The scene has been made using a sample scene. The scene is just a room with an instructor on the side. 
+The scene has been made using a sample scene. The scene is just a room built with cubes as walls, and a plane as a floor with an instructor on the side. 
 Also implemented a warning when you have bumped into an object in the environment.
-Next, we will try to implement navigation with the GoogleVR reticle instead of the kinect detecting your body. 
+Next, we will try to implement navigation with the GoogleVR reticle instead of the kinect detecting your body. This will require the use of the GvrReticlePointer prefab found in the latest version of GoogleVR.
 We will also be researching a way to attach the Cardboard camera to the head of the person's head in the unity environment.
+
+3/14/17
+Updated Google Cardboard to the newer version, Google VR. 
+Replaced the Cardboard Camera with the GvrViewerMain prefab. 
+Implemented the reticle by adding the GvrReticlePointer to the camera prefab.
+Next, we will be researching a way to attach the Cardboard camera to the head of the person's head in the unity environment
 
 
