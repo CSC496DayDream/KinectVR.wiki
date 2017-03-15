@@ -19,5 +19,12 @@ Met with Alan for an hour because I had to leave early. We watched and did a tut
 2/27/2017
 Personally worked on getting the tutorial to work on an my iPhone through installing a Mac OS X virtual machine on my laptop. However, I found out that there is some problem with my laptop where I am not able to enable virtualization on it and will have to contact Acer to do so. However, we met and got a little further in our progression where we got the the Kinect to connect to the node.js server while in our Unity environment, but when we built the app on the Android phone, it shows a black screen. We got it to work by dragging the CardboardMain object (Camera) in the environment to create the VR effect. We used a predefined scene with Alice Manager installed to help us connect to the node.js server. Next we will have to figure out a way to get the phone app and the node.js server connected with each other. I will also need to eventually get Acer to fix my laptop problems so I can get back to being a more helpful partner. Until then, I will continue to research ways to complete our task in getting the VR app to connect to the node.js server to receive the data from the Kinect.
 
-3/10/17
+3/10/17 - 3/13/17
 Researched and experimented ways to combine the kinect prefab and the GoogleVR prefab in one project all week. 
+The VR interface is working and the kinect is detecting when people are in the playing area. 
+The scene has been made using a sample scene. The scene is just a room with an instructor on the side. 
+Also implemented a warning when you have bumped into an object in the environment.
+Next, we will try to implement navigation with the GoogleVR reticle instead of the kinect detecting your body. 
+We will also be researching a way to attach the Cardboard camera to the head of the person's head in the unity environment.
+
+
