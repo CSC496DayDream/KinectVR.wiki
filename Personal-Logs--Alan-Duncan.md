@@ -45,5 +45,13 @@ Core functionalities will be more of a focus so smaller problems do not take up 
 
 
 Collisions and triggers with boxes works perfectly. Will evolve this to work with how each exercise should be done. 
+3/15-3/21
+Getting close to fixing the camera problem, turns out it was easier to fix that anticipated. 
+
+Found a avatar that actually mocks the motions received from the node js server. 
+
+KJ has been working on the menu and seems to have made great progress with it. Will test this with phone soon. 
+
+Will begin working on a final prototype, will try and make it as functional as possible in this last week. 
 
 
