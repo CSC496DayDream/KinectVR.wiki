@@ -31,6 +31,15 @@ We will also be researching a way to attach the Cardboard camera to the head of 
 Updated Google Cardboard to the newer version, Google VR. 
 Replaced the Cardboard Camera with the GvrViewerMain prefab. 
 Implemented the reticle by adding the GvrReticlePointer to the camera prefab.
-Next, we will be researching a way to attach the Cardboard camera to the head of the person's head in the unity environment
+Next, we will be researching a way to attach the Cardboard camera to the head of the person's head in the unity environment.
+
+3/19/17
+Made a main menu scene to navigate from menu/scene to menu/scene. 
+Made "start" button to navigate to the gym scene.
+Imported the KinectVR package.
+Got the kinect to track all movemnets of the user.
+Currently working on the exercise selection menu where users will be able to choose which exercise they want to do.
+Still need to somehow make the GoogleVR camera (GvrViewerMain) set to the head of the avatar that represents the user.
+Next, we will have the menus finished and the navigations will be functional.
 
 
