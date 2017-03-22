@@ -45,6 +45,8 @@ Core functionalities will be more of a focus so smaller problems do not take up 
 
 
 Collisions and triggers with boxes works perfectly. Will evolve this to work with how each exercise should be done. 
+
+
 3/15-3/21
 Getting close to fixing the camera problem, turns out it was easier to fix that anticipated. 
 
