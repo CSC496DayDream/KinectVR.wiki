@@ -54,4 +54,6 @@ KJ has been working on the menu and seems to have made great progress with it. W
 
 Will begin working on a final prototype, will try and make it as functional as possible in this last week. 
 
+Camera follows player but from high above. Should be a quick fix. Once camera is fixed app will be put on phones for testing the implementations. 
+
 
