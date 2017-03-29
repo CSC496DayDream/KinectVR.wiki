@@ -58,4 +58,23 @@ Will begin working on a final prototype, will try and make it as functional as p
 
 Camera follows player but from high above. Should be a quick fix. Once camera is fixed app will be put on phones for testing the implementations. 
 
+3/21-3/28
+Trying to get the phone to connect to the nodejs server. Also getting many errors when trying to run the program now. 
+
+Fixed the errors turns out there were unnecessary files in the assets. Getting rid of them fixed it. 
+
+Figured out that the school's wifi was blocking the phone from connecting to Node js, will use hotspot from now on. 
+
+The apk always crashes when run on the phone. The older cardboard version works fine, but it is not optimal. 
+
+Found a new beta update(5.6) for unity that provided a better version of cardboard to run with Google VR. It now runs on the phone. 
+
+KJ got the menus to work to navigate to the first workout. 
+
+Scripts for the workout are simple for now. Allows user to squat and displays when squatting and when not based off of whether or not the player is in the trigger area. 
+
+Going to work on improving the squat workout as it is very simple right now. Node Js might be what causes some of the issues but not 100% yet on that. 
+
+The apk takes a few reboots sometimes to get it to receive the kinect data so that needs to be optimized as well in the future.  
+
 
