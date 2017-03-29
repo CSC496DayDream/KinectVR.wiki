@@ -43,3 +43,11 @@ Still need to somehow make the GoogleVR camera (GvrViewerMain) set to the head o
 Next, we will have the menus finished and the navigations will be functional.
 
 
+3/28/2017
+Got the GvrViewerMain to be at the head of the player by importing a KinectVR GameObject from a Demo that set its camera to the head of the player. 
+Solved the problem of the scenes taking forever. The importing of a knew KinectVR GameObject helped this a lot. Also changed the MainMenu script to unload the script once a new scene is loaded.
+Added functionality to the squatting exercise where if the player is in a certain area, there will be a message to squat and will be notified if they squatted good.
+Fixed the build error that came up. It said that it was unable to merge the Android manifest. 
+Fixed a crashing problem by updating Unity to 5.6 beta. This was released on March 17.
+Got Kinect information to transfer to phone by creating a hotspot using my phone and connected to it on the laptop and phone. 
+Next we plan to polish the squatting functionality and add more exercises. 
