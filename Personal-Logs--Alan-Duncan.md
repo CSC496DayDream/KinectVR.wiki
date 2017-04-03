@@ -78,3 +78,13 @@ Going to work on improving the squat workout as it is very simple right now. Nod
 The apk takes a few reboots sometimes to get it to receive the kinect data so that needs to be optimized as well in the future.  
 
 
+3/28-4/3
+KJ began to work on fixing the pause menu to try and get it to properly work. 
+
+Found a strap for the cardboard so users will be able to wear the low budget cardboard device on their head. 
+
+Began to type up a manual for instructional purposes. 
+
+Going to try and make the file as small as the team can. Discovered a lot of materials and prefabs that do not need to be there. 
+
+Working on a new workout and optimizing the current one. Will try and make the next workout fully utilize the capabilities of the kinect. The workout will try and have the user do lunges. 
