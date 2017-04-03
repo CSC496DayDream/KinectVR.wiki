@@ -51,3 +51,7 @@ Fixed the build error that came up. It said that it was unable to merge the Andr
 Fixed a crashing problem by updating Unity to 5.6 beta. This was released on March 17.
 Got Kinect information to transfer to phone by creating a hotspot using my phone and connected to it on the laptop and phone. 
 Next we plan to polish the squatting functionality and add more exercises. 
+
+4/2/17
+Wrote a User Manual that will allow the user to understand how to build the app on the phone and how to navigate through the app. 
+Also added the back and main menu buttons to the gym scene to allow the user to either go back to the Selection Menu scene or to the Main Menu scene respectively.
