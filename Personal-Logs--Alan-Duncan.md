@@ -100,4 +100,4 @@ Most keyboards have to be purchased so Alan will try to get the free one to work
 
 KJ got the keyboard he made to work. It connects to the server, but issues rose. The character does not transfer from scene to scene, seems to stay in the first one.
 
-Still trying to fix the issues. Two models were added to each workout scene to show the user what to do as well as a text description. One more workout at least needs to be added. 
+Still trying to fix the issues. Two models were added to each workout scene to show the user what to do as well as a text description. 
