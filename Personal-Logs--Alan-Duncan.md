@@ -12,7 +12,8 @@
 
 2/5/2017 - Group meet to see where we are on research and to see what else needs to be looked at. We set a deadline to have kinect vr demo done by the 2/12/2017. Weston will work on Unity research while KJ and I mainly focus on getting the Demo to work.
 
-2/6/2017 - Got a Hello world with node.js to work, still need to use it more and test things so demo will be easy to set up. Also did android studio hello world, not sure how much we will need to use it and what functionalities of it we will use.
+2/6/2017 - Got a Hello world with node.js to work, still need to use it more and test things so demo will be easy to set
+ up. Also did android studio hello world, not sure how much we will need to use it and what functionalities of it we will use.
 
 Week of the 6th: Found a client and discussed what they want to see out of kinect vr. Went over options came to a decision for a fitness app for kinectvr. Calvin agreed to be very involved in this process. 
 
@@ -88,3 +89,15 @@ Began to type up a manual for instructional purposes.
 Going to try and make the file as small as the team can. Discovered a lot of materials and prefabs that do not need to be there. 
 
 Working on a new workout and optimizing the current one. Will try and make the next workout fully utilize the capabilities of the kinect. The workout will try and have the user do lunges. 
+
+
+Cross Group Testing to Beta
+Have begun to try and look for ways to make connecting to the server easier. Might look into having the user type it in with a vr keyboard, or get the server to display and connect from there. 
+
+Messaged the creator of Kinect vr and he recommended we have the user type the IP in. 
+
+Most keyboards have to be purchased so Alan will try to get the free one to work. KJ is attempting to make one. 
+
+KJ got the keyboard he made to work. It connects to the server, but issues rose. The character does not transfer from scene to scene, seems to stay in the first one.
+
+Still trying to fix the issues. Two models were added to each workout scene to show the user what to do as well as a text description. One more workout at least needs to be added. 
