@@ -55,3 +55,16 @@ Next we plan to polish the squatting functionality and add more exercises.
 4/2/17
 Wrote a User Manual that will allow the user to understand how to build the app on the phone and how to navigate through the app. 
 Also added the back and main menu buttons to the gym scene to allow the user to either go back to the Selection Menu scene or to the Main Menu scene respectively.
+
+4/9/17 -4/23/17
+We began to work on fixing the pause menu to try and get it to properly work.
+Found a strap for the cardboard so users will be able to wear the low budget cardboard device on their head.
+Began to type up a manual for instructional purposes.
+Going to try and make the file as small as the team can. Discovered a lot of materials and prefabs that do not need to be there.
+Working on a new workout and optimizing the current one. Will try and make the next workout fully utilize the capabilities of the kinect. The workout will try and have the user do lunges.
+Cross Group Testing to Beta Have begun to try and look for ways to make connecting to the server easier. Might look into having the user type it in with a vr keyboard, or get the server to display and connect from there.
+Messaged the creator of Kinect vr and he recommended we have the user type the IP in.
+Most keyboards have to be purchased so Alan will try to get the free one to work. We are attempting to make one.
+We got the keypad to work. It connects to the server, but issues rose. The character does not transfer from scene to scene, seems to stay in the first one.
+Still trying to fix the issues. Two models were added to each workout scene to show the user what to do as well as a text description.
+
